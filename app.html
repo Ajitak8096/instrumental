@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Instrument Splitter & Tone Cloner</title>
+<link rel="stylesheet" href="styles.css" />
+<script src="https://unpkg.com/wavesurfer.js"></script>
+<script defer src="script.js"></script>
+</head>
+<body>
+  <div class="background-bubbles">
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <nav class="navbar glass">
+    <h1>Instrument Splitter & Tone Cloner</h1>
+    <button id="logoutBtn">Logout</button>
+  </nav>
+
+  <div class="app-container glass">
+    <!-- Upload section -->
+    <section class="card glass">
+      <h2>1) Upload original song</h2>
+      <input type="file" id="songFile" accept="audio/*" />
+      <div class="row">
+        <button id="uploadBtn" class="red-btn">Upload (/upload)</button>
+        <button id="separateBtn">Call /separate</button>
+      </div>
+    </section>
+
+    <!-- Stems section -->
+    <section class="card glass">
+      <h2>2) Stems</h2>
+      <div id="stemsList">No stems yet. Call /separate.</div>
+    </section>
+
+    <!-- Recording section -->
+    <section class="card glass">
+      <h2>3) Record new audio</h2>
+      <label for="micSelect">Select Microphone:</label>
+      <select id="micSelect"></select>
+
+      <label for="speakerSelect">Select Speaker:</label>
+      <select id="speakerSelect"></select>
+
+      <button id="recordBtn">Start Recording</button>
+      <audio id="recordingAudio" controls></audio>
+    </section>
+
+    <!-- Waveform section -->
+    <section class="card glass">
+      <h2>4) Waveform & controls</h2>
+      <div id="waveform"></div>
+      <div class="row">
+        <button id="playPauseBtn">Play/Pause</button>
+        <button id="stopBtn">Stop</button>
+        <button id="resetZoomBtn">Reset Zoom</button>
+      </div>
+    </section>
+
+    <!-- Apply tone section -->
+    <section class="card glass">
+      <h2>5) Apply tone</h2>
+      <div class="row">
+        <button id="applyToneBtn">Apply Tone (/apply_tone)</button>
+        <a id="downloadLink" class="button" href="#" download="processed_audio.wav" style="display:none">Download Result</a>
+      </div>
+    </section>
+
+    <footer class="muted">Set your API base URL in script.js. Backend must enable CORS.</footer>
+  </div>
+</body>
+</html>

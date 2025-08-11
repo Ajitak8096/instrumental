@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login / Signup</title>
+  <link rel="stylesheet" href="auth.css" />
+</head>
+<body>
+  <div class="background-bubbles">
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="book-container">
+    <div class="tabs">
+      <button id="tabSignIn" class="tab-btn active">Sign In</button>
+      <button id="tabSignUp" class="tab-btn">Sign Up</button>
+    </div>
+
+    <div id="signInPane" class="pane active">
+      <h2>Sign In</h2>
+      <input type="text" id="signinUser" placeholder="Username" />
+      <input type="password" id="signinPass" placeholder="Password" />
+      <button id="signinBtn" class="primary">Login</button>
+      <p id="signinMsg" class="msg"></p>
+    </div>
+
+    <div id="signUpPane" class="pane">
+      <h2>Sign Up</h2>
+      <input type="text" id="signupUser" placeholder="Username" />
+      <input type="password" id="signupPass" placeholder="Password" />
+      <button id="signupBtn" class="primary">Sign Up</button>
+      <p id="signupMsg" class="msg"></p>
+    </div>
+  </div>
+
+  <script src="auth.js"></script>
+</body>
+</html>
